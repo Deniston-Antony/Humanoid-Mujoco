@@ -1,0 +1,11 @@
+{
+  "scenario": "walk_forward_slow",
+  "episodes": 20,
+  "seconds": 10.0,
+  "survived": 20,
+  "mean_forward_speed": 0.092,
+  "mean_yaw_rate": 0.021,
+  "mean_displacement": 0.895,
+  "mean_footsteps_reached": null,
+  "mean_footsteps_planned": null
+}

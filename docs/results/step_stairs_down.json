@@ -1,0 +1,11 @@
+{
+  "scenario": "step_stairs_down",
+  "episodes": 20,
+  "seconds": 10.0,
+  "survived": 0,
+  "mean_forward_speed": 0.393,
+  "mean_yaw_rate": -0.045,
+  "mean_displacement": 1.607,
+  "mean_footsteps_reached": 4.2,
+  "mean_footsteps_planned": 19.0
+}

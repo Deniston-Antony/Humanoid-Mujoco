@@ -1,0 +1,11 @@
+{
+  "scenario": "step_backward",
+  "episodes": 20,
+  "seconds": 10.0,
+  "survived": 20,
+  "mean_forward_speed": -0.129,
+  "mean_yaw_rate": 0.0,
+  "mean_displacement": 1.143,
+  "mean_footsteps_reached": 12.7,
+  "mean_footsteps_planned": 19.0
+}

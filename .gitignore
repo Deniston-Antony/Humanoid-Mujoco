@@ -4,3 +4,9 @@ __pycache__*
 *.egg-info
 *.#~
 logs*
+
+# Local training output (large); best checkpoints are in pretrained/
+.venv/
+experiments/
+pretrained/*/videos/
+/screenshot.png

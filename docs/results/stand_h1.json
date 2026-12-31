@@ -1,0 +1,11 @@
+{
+  "scenario": "stand_h1",
+  "episodes": 20,
+  "seconds": 10.0,
+  "survived": 20,
+  "mean_forward_speed": -0.002,
+  "mean_yaw_rate": -0.004,
+  "mean_displacement": 0.045,
+  "mean_footsteps_reached": null,
+  "mean_footsteps_planned": null
+}
